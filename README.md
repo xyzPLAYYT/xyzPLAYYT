@@ -1,3 +1,9 @@
+<div align="center">
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:140B2D,50:5421A8,100:9B5DE5&height=180&section=header&text=xyzPLAYYT&fontSize=48&fontColor=FFFFFF&animation=twinkling&fontAlignY=38" width="100%" alt="Animated purple profile banner" />
+
+</div>
+
 <!-- Profile README for github.com/xyzPLAYYT -->
 
 <div align="center">
@@ -130,4 +136,9 @@ I like taking an idea, shaping the interface, building a working version, and im
 
 <sub>Thanks for visiting my corner of GitHub 💜</sub>
 
+</div>
+
+
+<div align="center">
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:9B5DE5,50:5421A8,100:140B2D&height=100&section=footer&animation=twinkling" width="100%" alt="Animated purple footer" />
 </div>
